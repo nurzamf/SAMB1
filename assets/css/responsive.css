@@ -1,0 +1,269 @@
+/* ==========================================================================
+   SAMB Corporate Website — Responsive Breakpoints & Reduced Motion
+   Breakpoints: Laptop (<=1199px), Tablet (<=991px), Mobile (<=767px)
+   ========================================================================== */
+
+/* Laptop: 992px – 1199px */
+@media (max-width: 1199px) {
+  .services-panel {
+    padding: 52px 36px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-card {
+    min-height: 220px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 32px;
+  }
+
+  .nav-dropdown--mega {
+    width: 600px;
+    gap: 16px;
+  }
+
+  .nav-dropdown--mega-2 {
+    width: 440px;
+  }
+}
+
+/* Tablet: 768px – 991px */
+@media (max-width: 991px) {
+  .nav-menu,
+  .nav-actions .btn-warga {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero {
+    min-height: 620px;
+    padding-top: 140px;
+  }
+
+  .hero__tabs {
+    margin-top: 72px;
+    gap: 20px;
+  }
+
+  .about-body,
+  .faq-layout,
+  .two-col-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .services-panel__head,
+  .news-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .news-grid,
+  .three-col-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px;
+  }
+}
+
+/* Mobile: below 768px */
+@media (max-width: 767px) {
+  :root {
+    --container-gutter: 18px;
+  }
+
+  .utility-bar__inner {
+    flex-wrap: wrap;
+    padding: 6px 0;
+    gap: 8px;
+  }
+
+  .utility-links {
+    gap: 12px;
+  }
+
+  .utility-links a {
+    font-size: 0.7rem;
+  }
+
+  .hero {
+    min-height: 580px;
+    padding-top: 158px;
+    padding-bottom: 32px;
+  }
+
+  .hero__tabs {
+    margin-top: 48px;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .hero-tab {
+    padding: 12px 0 4px;
+  }
+
+  .section-about,
+  .section-news,
+  .section-faq,
+  .inner-section {
+    padding: 56px 0;
+  }
+
+  .about-head {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .metrics-grid,
+  .services-grid,
+  .news-grid,
+  .two-col-grid,
+  .three-col-grid,
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .services-panel {
+    padding: 36px 22px;
+    border-radius: 16px;
+  }
+
+  .service-card {
+    min-height: 190px;
+  }
+
+  .news-card {
+    height: 390px;
+  }
+
+  .partners-row {
+    gap: 28px;
+  }
+
+  .partner-item img {
+    height: 52px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-bottom__tech {
+    text-align: left;
+  }
+
+  .modal-backdrop--a11y {
+    justify-content: center;
+    padding: 8px;
+  }
+
+  .a11y-panel {
+    max-width: 100%;
+    padding: 12px 12px 10px;
+    gap: 8px;
+    border-radius: 14px;
+  }
+
+  .a11y-panel__title {
+    font-size: 1.125rem;
+  }
+
+  .a11y-panel__grid,
+  .a11y-sliders {
+    gap: 6px;
+  }
+
+  .a11y-tile {
+    min-height: 38px;
+    padding: 6px 8px;
+    font-size: 0.78125rem;
+    gap: 7px;
+  }
+
+  .a11y-tile svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .a11y-slider-row {
+    height: 38px;
+    padding-left: 10px;
+    grid-template-columns: minmax(92px, 1fr) minmax(56px, 0.9fr) 40px 32px 32px;
+  }
+
+  .a11y-slider-label,
+  .a11y-slider-val {
+    font-size: 0.75rem;
+  }
+
+  .a11y-panel__footer {
+    font-size: 0.6875rem;
+  }
+}
+
+/* Short viewports: keep Accessibility Tools panel completely visible without scrolling */
+@media (max-height: 660px) {
+  .modal-backdrop--a11y {
+    padding: 6px 12px;
+  }
+
+  .a11y-panel {
+    padding: 10px 14px;
+    gap: 6px;
+  }
+
+  .a11y-panel__grid,
+  .a11y-sliders {
+    gap: 5px;
+  }
+
+  .a11y-tile {
+    min-height: 36px;
+    padding: 5px 10px;
+  }
+
+  .a11y-slider-row {
+    height: 36px;
+  }
+}
+
+/* Reduced Motion Support (WCAG 2.2 / SPLaSK) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+
+  .hero-tab.is-active .hero-tab__fill {
+    transform: scaleX(1);
+  }
+}
